@@ -46,3 +46,14 @@ print("Count of 20 in tuple:", count)
 sort_num = sorted(numbers)
 
 print("Sorted numbers:", sort_num[-2])
+
+
+#------------
+
+numbers1 = (10, 20, 30, 40, 50, 60)
+
+print(numbers1[1:4])
+print(numbers1[:3])
+print(numbers1[2:])
+print(numbers1[::2])
+print(numbers1[::-1])
