@@ -30,3 +30,5 @@ str = "Hi welcome to python"
 for ch in str:
     if ch.lower() in "aeiou":
         print(ch);
+
+# 6. display count of 
