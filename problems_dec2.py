@@ -23,7 +23,8 @@
 
 def my_decorator(func):
     def wrapper():
-        print("Function is about to run")
+
+        print("Function start")
 
         result = func()
 
