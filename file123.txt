@@ -1,0 +1,27 @@
+1 What is File Handling?
+File handling allows a Python program to create, read, write, and modify files stored on a computer.
+
+Examples: - Read student details from a file. - Save marks or results. - Store application logs. - Save program output for later use.
+
+Python uses the built-in open() function to work with files.
+
+2 Opening a File
+file_object = open("filename", "mode")
+
+ Copy
+filename: name or path of the file.
+mode: how the file should be opened.
+file_object: object used to perform file operations.I'm karthigaI'm karthiga
+I'm karthiga\nI'm karthigaI'm karthiga 
+I'm karthigaI'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga
+I'm karthiga kirukki
+I'm karthiga kirukki
+I'm karthiga good girl
